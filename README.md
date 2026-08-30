@@ -35,7 +35,6 @@
 
 ```text
 .
-├── paper/                  # 발표 논문 PDF
 ├── src/consecutive_pose/   # 시간 프레임 결합 유틸리티
 ├── scripts/                # 데이터 준비와 기준 모델 학습 CLI
 ├── tests/                  # 시간 프레임 결합 단위 테스트
